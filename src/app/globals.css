@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  /* Ultra-Clean Minimalist Palette */
+  --m3-primary: #6366f1; /* Indigo */
+  --m3-on-primary: #ffffff;
+  --m3-primary-container: #f5f3ff;
+  --m3-on-primary-container: #4338ca;
+  
+  --m3-surface: #ffffff;
+  --m3-on-surface: #0f172a;
+  --m3-surface-variant: #f8fafc;
+  --m3-on-surface-variant: #64748b;
+  
+  --m3-outline: #e2e8f0;
+  --m3-outline-variant: #f1f5f9;
+  
+  /* Refined Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.dark {
+  --m3-primary: #818cf8;
+  --m3-on-primary: #ffffff;
+  --m3-primary-container: #1e1b4b;
+  --m3-on-primary-container: #e0e7ff;
+  
+  --m3-surface: #020617;
+  --m3-on-surface: #f8fafc;
+  --m3-surface-variant: #0f172a;
+  --m3-on-surface-variant: #94a3b8;
+  
+  --m3-outline: #1e293b;
+  --m3-outline-variant: #334155;
+}
+
+@layer base {
+  * {
+    @apply border-[var(--m3-outline)] box-border;
+  }
+  body {
+    @apply bg-[var(--m3-surface)] text-[var(--m3-on-surface)] selection:bg-[var(--m3-primary)] selection:text-white antialiased;
+    font-family: 'Outfit', sans-serif;
+  }
+}
+
+@layer components {
+  /* Minimalist Button System */
+  .m3-button-filled {
+    @apply h-11 px-8 rounded-full bg-[var(--m3-primary)] text-white font-semibold text-sm transition-all duration-300 hover:opacity-90 active:scale-95 flex items-center justify-center gap-2;
+  }
+
+  .m3-button-outlined {
+    @apply h-11 px-8 rounded-full border border-[var(--m3-outline)] bg-transparent text-[var(--m3-on-surface)] font-semibold text-sm transition-all duration-300 hover:bg-[var(--m3-surface-variant)] active:scale-95 flex items-center justify-center gap-2;
+  }
+
+  .m3-button-tonal {
+    @apply h-11 px-8 rounded-full bg-[var(--m3-primary-container)] text-[var(--m3-on-primary-container)] font-semibold text-sm transition-all duration-300 hover:opacity-80 active:scale-95 flex items-center justify-center gap-2;
+  }
+
+  /* Minimalist Card System */
+  .m3-card {
+    @apply p-8 rounded-3xl bg-[var(--m3-surface)] border border-[var(--m3-outline)] transition-all duration-500 hover:border-[var(--m3-primary)]/30 hover:shadow-xl;
+  }
+
+  .glass {
+    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-md border border-white/20 dark:border-white/5;
+  }
+}
+
+/* Scrollbar Refinement */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-[var(--m3-outline)] rounded-full transition-colors hover:bg-[var(--m3-on-surface-variant)];
+}

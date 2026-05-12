@@ -1,0 +1,90 @@
+{
+  "name": "Hakim",
+  "title": "Senior Software Architect & Distributed Systems Engineer",
+  "bio": "A dedicated engineer focused on architecting scalable, high-performance systems with a particular emphasis on seamless developer experiences and robust messaging protocols. My engineering philosophy centers on minimalist code design, prioritizing readability and long-term maintainability without sacrificing raw performance. With deep expertise in the JavaScript ecosystem and distributed middleware, I specialize in bridging the gap between complex backend infrastructure and intuitive, user-centric application logic to deliver resilient software solutions.",
+  "email": "hakim.dev@example.com",
+  "phone": "+1-555-0198",
+  "location": "San Francisco, CA (Remote)",
+  "skills": [
+    "JavaScript",
+    "Node.js",
+    "Java",
+    "JMS (Java Message Service)",
+    "Distributed Systems",
+    "Enterprise Integration Patterns",
+    "Middleware Development",
+    "System Architecture",
+    "RESTful API Design",
+    "DevOps Automation",
+    "CI/CD Pipelines",
+    "Developer Experience (DX)",
+    "TypeScript",
+    "Performance Optimization",
+    "Open Source Strategy"
+  ],
+  "projects": [
+    {
+      "name": "openjms",
+      "description": "Architected a high-performance implementation of the Java Message Service (JMS) API to facilitate reliable asynchronous communication across distributed enterprise environments. The project prioritizes fault-tolerant messaging and horizontal scalability for mission-critical data transport.",
+      "tech": [
+        "Java",
+        "JMS",
+        "Middleware",
+        "Distributed Computing"
+      ],
+      "github": "https://github.com/hakim/openjms",
+      "live": ""
+    },
+    {
+      "name": "doua",
+      "description": "Developed a lightweight JavaScript utility framework aimed at optimizing front-end performance and streamlining reactive component lifecycles. By leveraging modern ES6+ patterns, Doua provides a high-efficiency alternative for developers building data-intensive web applications.",
+      "tech": [
+        "JavaScript",
+        "ES6+",
+        "Web Performance",
+        "Front-end Engineering"
+      ],
+      "github": "https://github.com/hakim/doua",
+      "live": ""
+    },
+    {
+      "name": "onboarding",
+      "description": "Engineered an automated environment configuration suite designed to reduce developer ramp-up time and standardize local development stacks. This toolset automates complex dependency management and provides a unified entry point for multi-repository engineering teams.",
+      "tech": [
+        "Automation",
+        "Shell Scripting",
+        "DX Tools",
+        "Infrastructure as Code"
+      ],
+      "github": "https://github.com/hakim/onboarding",
+      "live": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "Nexus Enterprise Solutions",
+      "role": "Principal Software Engineer",
+      "period": "2019 — Present",
+      "description": "Leading the development of core messaging infrastructure and cross-team automation tooling. Responsible for modernizing legacy middleware and mentoring senior staff on distributed system design principles."
+    },
+    {
+      "company": "Stack Logic Inc.",
+      "role": "Senior Full Stack Developer",
+      "period": "2016 — 2019",
+      "description": "Spearheaded the migration of monolithic services to a microservices architecture, improving system uptime and deployment frequency by 40% through rigorous CI/CD implementations."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Global Institute of Technology",
+      "degree": "B.S. in Computer Science",
+      "period": "2012 — 2016"
+    }
+  ],
+  "social_links": {
+    "github": "https://github.com/hakim",
+    "linkedin": "https://linkedin.com/in/hakim-dev",
+    "website": "https://hakim.dev"
+  },
+  "userId": "user_3DagMZWOzJgU2fk0HL3ukNC1pP3"
+}

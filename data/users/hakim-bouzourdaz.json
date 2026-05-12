@@ -1,0 +1,114 @@
+{
+  "name": "Hakim Bouzourdaz",
+  "title": "Full-Stack Software Engineer & EdTech Architect",
+  "bio": "A results-driven software engineer specialized in building high-performance web ecosystems and cross-platform applications. My engineering philosophy centers on 'BeOriginal'—creating bespoke digital solutions that bridge the gap between complex backend logic and intuitive user experiences. With deep expertise in Astro, Python, and TypeScript, I focus on developing scalable educational technologies and minimalist interfaces that prioritize speed, accessibility, and architectural integrity.",
+  "email": "h.bouzourdaz@gmail.com",
+  "phone": "Available upon request",
+  "location": "Setif, Algeria",
+  "skills": [
+    "JavaScript (ES6+)",
+    "TypeScript",
+    "Python",
+    "Astro",
+    "HTML5/SCSS",
+    "KivyMD",
+    "Material Design 3",
+    "React.js",
+    "Responsive Web Design",
+    "Git/GitHub",
+    "UI/UX Engineering",
+    "Vercel/Netlify Deployment",
+    "PWA Development",
+    "Mobile App Architecture",
+    "Cross-Platform Development"
+  ],
+  "projects": [
+    {
+      "name": "SchoolBit-v1",
+      "description": "A comprehensive educational management platform designed to streamline academic workflows. Built with JavaScript, it provides a centralized dashboard for real-time interaction and data management for educational institutions.",
+      "tech": [
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Netlify"
+      ],
+      "github": "https://github.com/hbouzourdaz/SchoolBit-v1",
+      "live": "https://schoolbit.netlify.app/"
+    },
+    {
+      "name": "Quran MD3 App",
+      "description": "A cross-platform mobile and desktop application focused on high-performance media delivery. Developed using Python and KivyMD, it implements Material Design 3 principles to ensure a premium, ad-free user experience.",
+      "tech": [
+        "Python",
+        "KivyMD",
+        "Material Design 3",
+        "Android SDK"
+      ],
+      "github": "https://github.com/hbouzourdaz/quran-app",
+      "live": ""
+    },
+    {
+      "name": "Astro Platform Starter",
+      "description": "A performance-first boilerplate for modern web applications. Utilizes the Astro framework to achieve superior Core Web Vitals and SEO rankings through optimized static site generation and minimal client-side shipping.",
+      "tech": [
+        "Astro",
+        "TypeScript",
+        "SCSS",
+        "Frontend Architecture"
+      ],
+      "github": "https://github.com/hbouzourdaz/astro-platform-starter",
+      "live": ""
+    },
+    {
+      "name": "HakimHub",
+      "description": "A sophisticated digital portal and resource aggregator. Engineered for high-speed content delivery and seamless navigation, serving as a unified entry point for multiple specialized web tools.",
+      "tech": [
+        "HTML",
+        "JavaScript",
+        "Vercel",
+        "CSS"
+      ],
+      "github": "https://github.com/hbouzourdaz/HakimHub",
+      "live": "https://hakim-hub-dz.vercel.app/"
+    },
+    {
+      "name": "Web2App Engine",
+      "description": "An innovative conversion utility designed to bridge the gap between web platforms and native mobile environments, focusing on responsiveness and smooth asset rendering.",
+      "tech": [
+        "HTML5",
+        "Progressive Web Apps",
+        "Mobile Optimization"
+      ],
+      "github": "https://github.com/hbouzourdaz/Web2App",
+      "live": "https://web2-app-seven.vercel.app"
+    }
+  ],
+  "experience": [
+    {
+      "company": "SchoolBit Project",
+      "role": "Lead Developer",
+      "period": "2022 - Present",
+      "description": "Architected the initial version of a modern school management system, focusing on modularity and high-performance frontend interfaces using vanilla JavaScript and modern CSS."
+    },
+    {
+      "company": "Freelance Engineering",
+      "role": "Full-Stack Developer",
+      "period": "2020 - 2022",
+      "description": "Developed several niche web platforms including physics blogs and specialized utility apps, maintaining a focus on clean code and rapid deployment via Vercel and Netlify."
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of Setif",
+      "degree": "Computer Science / Software Engineering",
+      "period": "2019 - 2023"
+    }
+  ],
+  "social_links": {
+    "github": "https://github.com/hbouzourdaz",
+    "linkedin": "https://linkedin.com/in/hbouzourdaz",
+    "website": "http://hbouzourdaz.space"
+  },
+  "userId": "user_3DagMZWOzJgU2fk0HL3ukNC1pP3",
+  "image": ""
+}

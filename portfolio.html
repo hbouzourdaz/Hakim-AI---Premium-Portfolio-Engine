@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="kab" dir="ltr" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FBF9F1">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <link rel="apple-touch-icon" href="../../images/favicon.svg">
+  <title data-i18n="cv_title">السيرة الذاتية | حكيم</title>
+  
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+  
+  <style>
+    body { opacity: 0; transition: opacity 0.4s ease-in; }
+    body.ready { opacity: 1; }
+  </style>
+  <style type="text/tailwindcss">
+    @custom-variant dark (&:where(.dark, .dark *));
+    @theme {
+      --font-sans: 'Rubik', ui-sans-serif, system-ui, sans-serif;
+      --color-m3-primary: #4C662B;
+      --color-m3-on-primary: #FFFFFF;
+      --color-m3-primary-container: #CDE8A4;
+      --color-m3-on-primary-container: #131F00;
+      --color-m3-surface: #FBF9F1;
+      --color-m3-on-surface: #1A1C16;
+      --color-m3-surface-variant: #E1E4D5;
+      --color-m3-on-surface-variant: #44483D;
+      --color-m3-outline: #75796C;
+      --color-m3-surface-dark: #0F110A;
+      --color-m3-on-surface-dark: #F2F2E9;
+      --color-m3-surface-variant-dark: #44483D;
+      --color-m3-on-surface-variant-dark: #C5C8BA;
+      --color-m3-primary-dark: #B1CC8A;
+      --color-m3-on-primary-dark: #1F3700;
+    }
+  </style>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-m3-surface text-m3-on-surface dark:bg-m3-surface-dark dark:text-m3-on-surface-dark min-h-screen flex flex-col font-sans antialiased">
+
+  <header class="fixed top-0 left-0 right-0 z-50 bg-m3-surface/80 dark:bg-m3-surface-dark/80 backdrop-blur-xl border-b border-m3-outline/30 dark:border-m3-outline/20 transition-all">
+    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="p-2 rounded-full hover:bg-m3-primary-container hover:text-m3-on-primary-container text-m3-primary dark:text-m3-primary-dark transition-all active:scale-90" title="Back">
+          <span class="material-symbols-rounded rtl:-scale-x-100">arrow_back</span>
+        </a>
+        <h1 class="font-bold text-lg" data-i18n="cv_title">السيرة الذاتية</h1>
+      </div>
+      
+      <div class="flex items-center gap-2">
+        <!-- Language Toggle -->
+        <div class="relative group" id="lang-dropdown-container">
+          <button id="lang-toggle" class="flex items-center gap-1 p-2 rounded-full hover:bg-m3-on-surface/5 dark:hover:bg-m3-on-surface-dark/5 transition-colors">
+            <img id="lang-icon" src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Berber_flag.svg" class="w-6 h-4 object-cover rounded-sm" alt="Language">
+            <span class="material-symbols-rounded text-sm opacity-60">expand_more</span>
+          </button>
+          
+          <div id="lang-menu" dir="ltr" class="absolute top-full mt-2 right-0 bg-m3-surface-variant dark:bg-m3-surface-variant-dark border border-m3-outline/10 rounded-2xl shadow-xl w-max min-w-[120px] opacity-0 pointer-events-none transition-all duration-200 z-[100] overflow-hidden">
+            <button class="flex items-center gap-2 px-3 py-1.5 hover:bg-m3-primary-container hover:text-m3-on-primary-container transition-colors text-sm font-medium w-full first:rounded-t-2xl last:rounded-b-2xl" data-lang="kab">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/e/ec/Berber_flag.svg" class="w-5 h-3.5 object-cover rounded-sm shrink-0" alt="Kabyle">
+              <div class="flex flex-col items-start leading-tight">
+                <span>Taqbaylit</span>
+                <span class="text-[10px] font-normal opacity-80 mt-0.5">ⵜⴰⵇⴱⴰⵢⵍⵉⵜ</span>
+              </div>
+            </button>
+            <button class="flex items-center gap-2 px-3 py-1.5 hover:bg-m3-primary-container hover:text-m3-on-primary-container transition-colors text-sm font-medium w-full first:rounded-t-2xl last:rounded-b-2xl" data-lang="ar">
+              <img src="https://flagcdn.com/w40/dz.png" class="w-5 h-3.5 object-cover rounded-sm" alt="Arabic">
+              <span>العربية</span>
+            </button>
+            <button class="flex items-center gap-2 px-3 py-1.5 hover:bg-m3-primary-container hover:text-m3-on-primary-container transition-colors text-sm font-medium w-full first:rounded-t-2xl last:rounded-b-2xl" data-lang="fr">
+              <img src="https://flagcdn.com/w40/fr.png" class="w-5 h-3.5 object-cover rounded-sm" alt="French">
+              <span>Français</span>
+            </button>
+            <button class="flex items-center gap-2 px-3 py-1.5 hover:bg-m3-primary-container hover:text-m3-on-primary-container transition-colors text-sm font-medium w-full first:rounded-t-2xl last:rounded-b-2xl" data-lang="en">
+              <img src="https://flagcdn.com/w40/gb.png" class="w-5 h-3.5 object-cover rounded-sm" alt="English">
+              <span>English</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="p-2 rounded-full hover:bg-m3-on-surface/5 dark:hover:bg-m3-on-surface-dark/5 transition-colors" title="Toggle Theme">
+          <span id="theme-icon" class="material-symbols-rounded">dark_mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-4xl mx-auto px-4 pt-24 pb-24">
+    
+    <!-- Hero Section -->
+    <section class="mb-12 text-center flex flex-col items-center">
+      <div class="w-24 h-24 rounded-full border-4 border-m3-primary p-1 mb-6">
+        <img src="avatar.png" class="w-full h-full rounded-full object-cover">
+      </div>
+      <h2 class="text-4xl font-bold mb-2" data-i18n="name">حكيم بوزورداز</h2>
+      <p class="text-m3-primary dark:text-m3-primary-dark font-medium text-xl mb-6" data-i18n="cv_subtitle"></p>
+      
+      <div class="flex flex-wrap justify-center gap-3">
+        <span class="px-4 py-1.5 rounded-full bg-m3-primary-container text-m3-on-primary-container text-sm font-bold border border-m3-primary/20" data-i18n="cv_physic"></span>
+        <span class="px-4 py-1.5 rounded-full bg-m3-primary-container text-m3-on-primary-container text-sm font-bold border border-m3-primary/20" data-i18n="cv_dev"></span>
+      </div>
+    </section>
+
+    <!-- Content Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Right Column (Education & Skills) -->
+      <div class="md:col-span-1 space-y-8 order-2 md:order-1">
+        
+        <!-- Skills -->
+        <div class="bg-m3-surface-variant dark:bg-m3-surface-variant-dark p-6 rounded-[32px] border border-m3-outline">
+          <h3 class="flex items-center gap-2 font-bold text-xl mb-4 text-m3-primary dark:text-m3-primary-dark">
+            <span class="material-symbols-rounded">psychology</span>
+            <span data-i18n="cv_skills"></span>
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-m3-surface dark:bg-m3-surface-dark border border-m3-outline text-sm">HTML/CSS/JS</span>
+            <span class="px-3 py-1 rounded-lg bg-m3-surface dark:bg-m3-surface-dark border border-m3-outline text-sm">Tailwind CSS</span>
+            <span class="px-3 py-1 rounded-lg bg-m3-surface dark:bg-m3-surface-dark border border-m3-outline text-sm" data-i18n="cv_skill_physics_sim"></span>
+            <span class="px-3 py-1 rounded-lg bg-m3-surface dark:bg-m3-surface-dark border border-m3-outline text-sm" data-i18n="cv_skill_research"></span>
+            <span class="px-3 py-1 rounded-lg bg-m3-surface dark:bg-m3-surface-dark border border-m3-outline text-sm" data-i18n="cv_skill_teaching"></span>
+          </div>
+        </div>
+
+        <!-- Education -->
+        <div class="bg-m3-surface-variant dark:bg-m3-surface-variant-dark p-6 rounded-[32px] border border-m3-outline">
+          <h3 class="flex items-center gap-2 font-bold text-xl mb-4 text-m3-primary dark:text-m3-primary-dark">
+            <span class="material-symbols-rounded">school</span>
+            <span data-i18n="cv_edu"></span>
+          </h3>
+          <div class="space-y-4">
+            <div class="relative ps-4 border-s-2 border-m3-primary/30">
+              <div class="absolute -start-[7px] top-1 w-3 h-3 rounded-full bg-m3-primary"></div>
+              <div class="font-bold text-sm text-m3-primary dark:text-m3-primary-dark">2023 - 2024</div>
+              <div class="font-bold" data-i18n="cv_edu_master"></div>
+              <div class="text-sm text-m3-on-surface-variant dark:text-m3-on-surface-variant-dark" data-i18n="cv_edu_master_desc"></div>
+            </div>
+            <div class="relative ps-4 border-s-2 border-m3-primary/30">
+              <div class="absolute -start-[7px] top-1 w-3 h-3 rounded-full bg-m3-primary/50"></div>
+              <div class="font-bold text-sm text-m3-primary dark:text-m3-primary-dark">2021 - 2023</div>
+              <div class="font-bold" data-i18n="cv_edu_bachelor"></div>
+              <div class="text-sm text-m3-on-surface-variant dark:text-m3-on-surface-variant-dark" data-i18n="cv_edu_bachelor_desc"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left Column (Work Experience & Projects) -->
+      <div class="md:col-span-2 space-y-8 order-1 md:order-2">
+        
+        <!-- Work -->
+        <div class="bg-m3-surface dark:bg-m3-surface-dark p-8 rounded-[32px] border border-m3-outline shadow-sm">
+          <h3 class="flex items-center gap-2 font-bold text-2xl mb-6 text-m3-primary dark:text-m3-primary-dark">
+            <span class="material-symbols-rounded">business_center</span>
+            <span data-i18n="cv_work"></span>
+          </h3>
+          <div class="space-y-8">
+            <div class="relative ps-8 border-s-2 border-m3-primary">
+              <div class="absolute -start-[11px] top-0 w-5 h-5 rounded-full bg-m3-primary shadow-md"></div>
+              <div class="flex flex-col mb-1">
+                <span class="font-bold text-lg" data-i18n="cv_physic"></span>
+                <span class="text-m3-primary dark:text-m3-primary-dark text-sm font-medium" data-i18n="cv_work_edu_dept"></span>
+              </div>
+              <p class="text-m3-on-surface-variant dark:text-m3-on-surface-variant-dark leading-relaxed" data-i18n="cv_work_edu_desc">
+              </p>
+            </div>
+
+            <div class="relative ps-8 border-s-2 border-m3-primary">
+              <div class="absolute -start-[11px] top-0 w-5 h-5 rounded-full bg-m3-primary/30"></div>
+              <div class="flex flex-col mb-1">
+                <span class="font-bold text-lg" data-i18n="cv_dev"></span>
+                <span class="text-m3-primary dark:text-m3-primary-dark text-sm font-medium" data-i18n="cv_work_freelance"></span>
+              </div>
+              <p class="text-m3-on-surface-variant dark:text-m3-on-surface-variant-dark leading-relaxed" data-i18n="cv_work_freelance_desc">
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Projects Summary -->
+        <div class="bg-m3-surface dark:bg-m3-surface-dark p-8 rounded-[32px] border border-m3-outline shadow-sm">
+          <h3 class="flex items-center gap-2 font-bold text-2xl mb-6 text-m3-primary dark:text-m3-primary-dark">
+            <span class="material-symbols-rounded">stars</span>
+            <span data-i18n="cv_projects"></span>
+          </h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+             <div class="p-4 rounded-2xl bg-m3-secondary-container dark:bg-m3-secondary-container-dark border border-m3-primary">
+               <div class="font-bold mb-1">Exam DZ</div>
+               <div class="text-xs text-m3-on-surface-variant dark:text-m3-on-surface-variant-dark" data-i18n="cv_project_exam_desc"></div>
+             </div>
+             <div class="p-4 rounded-2xl bg-m3-secondary-container dark:bg-m3-secondary-container-dark border border-m3-primary">
+               <div class="font-bold mb-1" data-i18n="link_schoolhb_title"></div>
+               <div class="text-xs text-m3-on-surface-variant dark:text-m3-on-surface-variant-dark" data-i18n="cv_project_school_desc"></div>
+             </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Actions -->
+    <div class="mt-12 flex justify-center gap-4">
+       <a href="CV.pdf" target="_blank" class="flex items-center gap-2 px-8 py-4 rounded-full bg-m3-primary dark:bg-m3-primary-dark text-white dark:text-m3-on-primary-dark font-bold shadow-lg hover:scale-105 transition-all">
+         <span class="material-symbols-rounded">download</span>
+         <span data-i18n="cv_download"></span>
+       </a>
+    </div>
+
+  </main>
+
+
+
+  <script src="script.js" defer></script>
+</body>
+</html>
